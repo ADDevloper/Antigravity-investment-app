@@ -1,0 +1,87 @@
+export const STOCKS = {
+    AAPL: {
+        symbol: "AAPL",
+        name: "Apple Inc.",
+        price: 189.45,
+        change: 2.34,
+        changePercent: 1.25,
+        history: [
+            { time: "10:00", price: 185.20 },
+            { time: "10:30", price: 186.10 },
+            { time: "11:00", price: 185.80 },
+            { time: "11:30", price: 187.50 },
+            { time: "12:00", price: 188.20 },
+            { time: "12:30", price: 187.90 },
+            { time: "13:00", price: 188.50 },
+            { time: "13:30", price: 189.10 },
+            { time: "14:00", price: 189.45 },
+        ],
+    },
+    TSLA: {
+        symbol: "TSLA",
+        name: "Tesla, Inc.",
+        price: 245.60,
+        change: -5.20,
+        changePercent: -2.07,
+        history: [
+            { time: "10:00", price: 250.00 },
+            { time: "10:30", price: 248.50 },
+            { time: "11:00", price: 249.10 },
+            { time: "11:30", price: 247.20 },
+            { time: "12:00", price: 246.80 },
+            { time: "12:30", price: 245.90 },
+            { time: "13:00", price: 246.20 },
+            { time: "13:30", price: 245.40 },
+            { time: "14:00", price: 245.60 },
+        ],
+    },
+    NVDA: {
+        symbol: "NVDA",
+        name: "NVIDIA Corp.",
+        price: 875.30,
+        change: 15.40,
+        changePercent: 1.79,
+        history: [
+            { time: "10:00", price: 860.00 },
+            { time: "10:30", price: 865.50 },
+            { time: "11:00", price: 868.10 },
+            { time: "11:30", price: 870.20 },
+            { time: "12:00", price: 872.80 },
+            { time: "12:30", price: 871.90 },
+            { time: "13:00", price: 873.20 },
+            { time: "13:30", price: 874.40 },
+            { time: "14:00", price: 875.30 },
+        ],
+    }
+};
+
+export const NEWS = [
+    {
+        id: 1,
+        source: "Bloomberg",
+        title: "Tech Stocks Rally as AI Hype Continues to Drive Market",
+        time: "2h ago",
+        image: "https://images.unsplash.com/photo-1611974765270-ca1258634369?w=800&auto=format&fit=crop&q=60",
+    },
+    {
+        id: 2,
+        source: "Reuters",
+        title: "Federal Reserve Signals Potential Rate Cuts Later This Year",
+        time: "4h ago",
+        image: "https://images.unsplash.com/photo-1604594849809-dfedbc827105?w=800&auto=format&fit=crop&q=60",
+    },
+    {
+        id: 3,
+        source: "CNBC",
+        title: "Apple Announces New Vision Pro Updates at WWDC",
+        time: "5h ago",
+        image: "https://images.unsplash.com/photo-1563206767-5b1d97299337?w=800&auto=format&fit=crop&q=60",
+    },
+    {
+        id: 4,
+        source: "TechCrunch",
+        title: "Tesla's New Model 2 Rumors Spark Investor Interest",
+        time: "6h ago",
+        image: "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&auto=format&fit=crop&q=60",
+    },
+];

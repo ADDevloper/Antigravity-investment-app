@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  /* Deep dark background */
+  --background: #050505; 
+  --foreground: #ededed;
+  
+  /* Card & Surface colors */
+  --card: #121212;
+  --card-hover: #1a1a1a;
+  --border: #262626;
+  
+  /* Brand Colors */
+  --primary: #22c55e; /* Green-500 */
+  --primary-glow: rgba(34, 197, 94, 0.15);
+  
+  /* Secondary/Muted */
+  --muted: #737373;
+  --accent: #262626;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-hover: var(--card-hover);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-glow: var(--primary-glow);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
